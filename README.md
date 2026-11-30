@@ -28,4 +28,4 @@
 
 ## 更多介绍
 
-[使用 iOS OpenGL ES 实现长腿功能](http://www.lymanli.com/2019/03/04/ios-opengles-spring/)
+[使用 iOS OpenGL ES 实现长腿功能](https://lymanli.com/blog/ios-opengles-spring)
